@@ -1,0 +1,26 @@
+{
+  "id": "hd2weapons:field_stabilizer",
+  "displayName": "呼叫巢群稳定器",
+  "category": "OBJECTIVE",
+  "inputSequence": [
+    "LEFT",
+    "UP",
+    "RIGHT",
+    "DOWN",
+    "LEFT"
+  ],
+  "callInTimeTicks": 40,
+  "cooldownTicks": 0,
+  "maxCharges": -1,
+  "rechargeMode": "COOLDOWN",
+  "targetingMode": "THROWN_BEACON",
+  "payloadId": "hd2weapons:field_stabilizer",
+  "enabled": true,
+  "defaultEquipped": false,
+  "hd2Source": "MyHD2 -J original",
+  "pocFields": [
+    "callInTimeTicks",
+    "cooldownTicks"
+  ],
+  "pocReason": "Two-second utility dispatch. Slot-scoped mission command."
+}

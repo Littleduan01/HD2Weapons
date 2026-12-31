@@ -1,0 +1,6 @@
+{
+  "_comment": " Reinforce utility payload. Intentionally no direct/explosion/terrain/fire effect. THROWN_BEACON + UTILITY resolves only a server-authoritative fact event.",
+  "id": "hd2weapons:reinforce",
+  "kind": "UTILITY",
+  "_noDamageNote": "Do not add a fake 1-damage explosion. HD2Mission owns reinforcement business logic after StratagemUtilityResolveEvent."
+}

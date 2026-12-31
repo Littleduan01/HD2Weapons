@@ -1,0 +1,31 @@
+{
+  "_comment": " 扩展：轨道凝固汽油弹火力网（第三个战备）。呼叫参数在这里，伤害参数在 stratagem_payloads/orbital_napalm.json。",
+  "id": "hd2weapons:orbital_napalm_barrage",
+  "displayName": "轨道凝固汽油弹火力网",
+  "category": "ORBITAL",
+  "inputSequence": [
+    "RIGHT",
+    "RIGHT",
+    "DOWN",
+    "LEFT",
+    "RIGHT",
+    "UP"
+  ],
+  "_inputSequence_note": "呼叫码 = 右右下左右上（RRDLRU，6 位）。来源两处独立字段一致（2026-09-27 核对）：① helldivers.fandom.com/wiki/Stratagem_Codes 表格 `{{R}}{{R}}{{D}}{{L}}{{R}}{{U}}`；② 同站 Orbital_Napalm_Barrage 页 infobox 的 `code=ddsadw`（WASD 记法）= D D S A D W = 右右下左右上。",
+  "callInTimeTicks": 149,
+  "cooldownTicks": 4800,
+  "maxCharges": -1,
+  "rechargeMode": "COOLDOWN",
+  "targetingMode": "THROWN_BEACON",
+  "payloadId": "hd2weapons:orbital_napalm",
+  "enabled": true,
+  "defaultEquipped": true,
+  "hd2Source": "call-in 7.45s = 149 ticks（fandom 与 wiki.gg 一致；升级后 6.45s 不做）；cooldown 240s = 4800 ticks（wiki.gg：标准 240s / 全升级 205.2s，取标准）；uses unlimited；5 波 × 5 发 = 25 发 120mm；Bombardment Area Size 25m（→ 半径 12.5）；traits = Orbital, Incendiary, Explosive。来源 helldivers.wiki.gg/wiki/Orbital_Napalm_Barrage + helldivers.fandom.com（2026-09-27 核对）。",
+  "_displayName_note": "中文名取自用户（与 HD2 官方中文的命名规律一致：轨道 380mm 高爆弹幕 / 轨道游走火力网 / 轨道加特林火力网 —— barrage 类译作「火力网」）。",
+  "pocFields": [
+    "callInTimeTicks 的语义",
+    "barrageIntervalTicks",
+    "barrageWaveIntervalTicks"
+  ],
+  "pocReason": "① callInTimeTicks 这里当**第一发落地**的时间用（与 380mm 同一套语义），弹幕本身还会再持续约 20 秒，总时长约 27 秒 —— 与 wiki 的 'a prolonged barrage' 吻合，但 wiki 没明说 7.45s 是第一发还是整个弹幕，标 INFERENCE。② 波内 20 tick / 波间 90 tick 是**沿用 380mm 的节奏**（wiki 只给了发数 25 与区域 25m，没给凝固汽油弹的发射节奏）。要改直接编辑本文件，然后 /hd2stratagem reload。"
+}

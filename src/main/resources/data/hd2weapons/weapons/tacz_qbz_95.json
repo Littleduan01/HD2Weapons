@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:qbz_95",
+  "displayName": "95式 \"长弓\" 突击步枪",
+  "weaponSlot": "PRIMARY",
+  "standardDamage": 86,
+  "durableDamage": 28,
+  "penetration": 2,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 持续削弱耐久部位"
+}

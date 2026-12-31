@@ -1,0 +1,30 @@
+{
+  "_comment": "轨道380mm高爆弹幕的伤害参数。与单发 OPS 是**同一发炮弹**（380mm HE），区别只在 shellCount=15。",
+  "id": "hd2weapons:orbital_380mm_he_barrage",
+  "kind": "ORBITAL_BARRAGE",
+  "directDamage": 4000,
+  "directRadius": 1.0,
+  "directPenetration": 8,
+  "explosionDamage": 1500,
+  "explosionRadius": 12.0,
+  "explosionInnerRadius": 4.0,
+  "explosionPenetration": 6,
+  "demolitionForce": 40,
+  "fullRadiusDemolition": true,
+  "delayTicks": 0,
+  "shellCount": 15,
+  "barrageSpread": 18.0,
+  "barrageIntervalTicks": 20,
+  "creditGunId": "hd2weapons:stratagem/orbital_380mm_he_barrage",
+  "hd2Source": "helldivers.wiki.gg/wiki/Orbital_380mm_He_Barrage（2026-09-26 核对）：「firing 5-6 salvos of 3 shells. The rate of shells being shot is once per a second, and each salvo has a 2.5-seconds pause in between.」数据栏：Salvos=5、Bombs=3、Bombardment Area Size=36m、Inner 4m / Outer 12m / Shockwave 18m。每发弹体 4000 AP8（Anti-Tank IV）/ 爆炸 1500 AP6。fandom 同页亦记「15 Shells」「4000 (Projectile)+1500 (Explosion)」——两站一致。",
+  "pocFields": [
+    "directRadius",
+    "callInTimeTicks 的语义"
+  ],
+  "pocReason": "**波次结构已经是 SOURCE，不再是 POC**：5 波 × 3 发、波内 1 秒、波间 2.5 秒、轰击区 36m（→ 半径 18）全部来自 wiki.gg 正文与数据栏。换算成 tick：波内 20、波间 90（= 2×20 发弹 + 50 停顿）。\n仍标 POC 的两项：① directRadius 沿用 OPS 的 1.0 格（wiki 给的是 'Bombardment Area Size'，没说这是单发的直击半径还是整片轰击区）；② callInTimeTicks=170 这里当**第一发落地**的时间用，弹幕本身还会再持续约 20 秒（5 波 × 4.5 秒），所以总时长约 28 秒 —— 这与 wiki 的 'prolonged barrage' 描述吻合，但 wiki 没明说 8.45s 是第一发还是整个弹幕，标 INFERENCE。",
+  "barrageWaves": 5,
+  "barrageWaveIntervalTicks": 90,
+  "terrainRadius": 2.5,
+  "_terrainNote": "落点炸掉半径 2.5 格的方块（约 65 格上限，实际扣掉空气后更少）。**刻意做成按载荷 opt-in、默认 0** —— 要求「terrain destruction 默认关闭」，还明确要求精准打击不做地形破坏，所以只有 380mm（2.5）与凝固汽油弹（1.5）开着。\n实现放在战备层（StratagemService.carveCrater），**不在 BlastEntity 里** —— 那个类的既有不变式是「从不碰方块」，所有武器爆炸都依赖它；为战备去动它会把「枪的爆炸会不会拆家」变成一个新的待验证问题。\n挖不动的方块（基岩 / 屏障 / 传送门框）与流体一律跳过。想关掉：把 terrainRadius 改成 0，/hd2stratagem reload 即可。",
+  "_shipUpgradeHook": "**舰船升级接口（给将来用）**。HD2 的 `More Guns` 模块会把弹幕从 5 波 × 3 发（15 发）提到 6 波 × 3 发（18 发）—— wiki 原文「a barrage of 15-18 OPSes, depending on whether the More Guns ship module upgrade is unlocked」。\n现在要接它，只需在 config/hd2weapons/stratagem_payloads/ 下放一份同名覆盖文件，把 shellCount 改成 18、barrageWaves 改成 6，然后 /hd2stratagem reload。\n**不需要改代码** —— datapack + config 覆盖层就是那个接口（「API 要允许以后接」）。\n将来做舰船升级树时，把它接到「给玩家/队伍写一份覆盖文件」或「按玩家选不同的 payloadId」即可。"
+}

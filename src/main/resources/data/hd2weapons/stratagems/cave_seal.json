@@ -1,0 +1,26 @@
+{
+  "id": "hd2weapons:cave_seal",
+  "displayName": "呼叫支洞封堵模块",
+  "category": "OBJECTIVE",
+  "inputSequence": [
+    "LEFT",
+    "LEFT",
+    "DOWN",
+    "RIGHT",
+    "UP"
+  ],
+  "callInTimeTicks": 40,
+  "cooldownTicks": 0,
+  "maxCharges": -1,
+  "rechargeMode": "COOLDOWN",
+  "targetingMode": "THROWN_BEACON",
+  "payloadId": "hd2weapons:cave_seal",
+  "enabled": true,
+  "defaultEquipped": false,
+  "hd2Source": "MyHD2 -J original",
+  "pocFields": [
+    "callInTimeTicks",
+    "cooldownTicks"
+  ],
+  "pocReason": "Two-second utility dispatch. Slot-scoped mission command."
+}

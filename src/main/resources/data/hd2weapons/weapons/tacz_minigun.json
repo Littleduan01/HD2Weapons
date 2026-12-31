@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:minigun",
+  "displayName": "M134 转管机枪",
+  "weaponSlot": "SUPPORT",
+  "standardDamage": 68,
+  "durableDamage": 17,
+  "penetration": 3,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 高密度持续输出"
+}

@@ -1,0 +1,271 @@
+{
+  "music.bridge": {
+    "sounds": [
+      {
+        "name": "myhd2audio:music/bridge",
+        "stream": true
+      }
+    ]
+  },
+  "music.frontier": {
+    "sounds": [
+      {
+        "name": "myhd2audio:music/frontier",
+        "stream": true
+      }
+    ]
+  },
+  "music.evac": {
+    "sounds": [
+      {
+        "name": "myhd2audio:music/evac",
+        "stream": true
+      }
+    ]
+  },
+  "music.hold": {
+    "sounds": [
+      {
+        "name": "myhd2audio:music/hold",
+        "stream": true
+      }
+    ]
+  },
+  "music.deploy": {
+    "sounds": [
+      {
+        "name": "myhd2audio:music/deploy",
+        "stream": true
+      }
+    ]
+  },
+  "music.alert": {
+    "sounds": [
+      {
+        "name": "myhd2audio:music/alert",
+        "stream": true
+      }
+    ]
+  },
+  "music.combat": {
+    "sounds": [
+      {
+        "name": "myhd2audio:music/combat",
+        "stream": true
+      }
+    ]
+  },
+  "music.breach": {
+    "sounds": [
+      {
+        "name": "myhd2audio:music/breach",
+        "stream": true
+      }
+    ]
+  },
+  "music.bridge2": {
+    "sounds": [
+      {
+        "name": "myhd2audio:music/bridge2",
+        "stream": true
+      }
+    ]
+  },
+  "music.frontier2": {
+    "sounds": [
+      {
+        "name": "myhd2audio:music/frontier2",
+        "stream": true
+      }
+    ]
+  },
+  "music.alert2": {
+    "sounds": [
+      {
+        "name": "myhd2audio:music/alert2",
+        "stream": true
+      }
+    ]
+  },
+  "music.combat2": {
+    "sounds": [
+      {
+        "name": "myhd2audio:music/combat2",
+        "stream": true
+      }
+    ]
+  },
+  "music.breach2": {
+    "sounds": [
+      {
+        "name": "myhd2audio:music/breach2",
+        "stream": true
+      }
+    ]
+  },
+  "music.evac2": {
+    "sounds": [
+      {
+        "name": "myhd2audio:music/evac2",
+        "stream": true
+      }
+    ]
+  },
+  "sfx.shell_pass": {
+    "sounds": [
+      "hd2weapons:stratagem/orbital_incoming"
+    ],
+    "subtitle": "myhd2audio.subtitle.shell_pass"
+  },
+  "sfx.distant_boom": {
+    "sounds": [
+      "hd2weapons:stratagem/orbital_impact_3"
+    ],
+    "subtitle": "myhd2audio.subtitle.distant_boom"
+  },
+  "sfx.evac_ack": {
+    "sounds": [
+      "myhd2audio:sfx/evac_ack"
+    ],
+    "subtitle": "myhd2audio.subtitle.evac_ack"
+  },
+  "sfx.evac_approach": {
+    "sounds": [
+      "myhd2audio:sfx/evac_approach"
+    ],
+    "subtitle": "myhd2audio.subtitle.evac_approach"
+  },
+  "sfx.ramp_open": {
+    "sounds": [
+      "myhd2audio:sfx/ramp_open"
+    ],
+    "subtitle": "myhd2audio.subtitle.ramp_open"
+  },
+  "sfx.board_tick": {
+    "sounds": [
+      "myhd2audio:sfx/board_tick"
+    ],
+    "subtitle": "myhd2audio.subtitle.board_tick"
+  },
+  "sfx.evac_depart": {
+    "sounds": [
+      "myhd2audio:sfx/evac_depart"
+    ],
+    "subtitle": "myhd2audio.subtitle.evac_depart"
+  },
+  "sfx.stim_ready": {
+    "sounds": [
+      "myhd2audio:sfx/stim_ready"
+    ],
+    "subtitle": "myhd2audio.subtitle.stim_ready"
+  },
+  "sfx.supply_taken": {
+    "sounds": [
+      "myhd2audio:sfx/supply_taken"
+    ],
+    "subtitle": "myhd2audio.subtitle.supply_taken"
+  },
+  "sfx.supply_land": {
+    "sounds": [
+      "myhd2audio:sfx/supply_land"
+    ],
+    "subtitle": "myhd2audio.subtitle.supply_land"
+  },
+  "sfx.dive_land": {
+    "sounds": [
+      "myhd2audio:sfx/dive_land"
+    ],
+    "subtitle": "myhd2audio.subtitle.dive_land"
+  },
+  "sfx.objective_done": {
+    "sounds": [
+      "myhd2audio:sfx/objective_done"
+    ],
+    "subtitle": "myhd2audio.subtitle.objective_done"
+  },
+  "sfx.rock_echo": {
+    "sounds": [
+      "hd2weapons:stratagem/orbital_impact_1"
+    ],
+    "subtitle": "myhd2audio.subtitle.rock_echo"
+  },
+  "sfx.valley_echo": {
+    "sounds": [
+      "hd2weapons:stratagem/orbital_impact_2"
+    ],
+    "subtitle": "myhd2audio.subtitle.valley_echo"
+  },
+  "sfx.evac_abort": {
+    "sounds": [
+      "myhd2audio:sfx/evac_abort"
+    ],
+    "subtitle": "myhd2audio.subtitle.evac_abort"
+  },
+  "sfx.evac_touchdown": {
+    "sounds": [
+      "myhd2audio:sfx/evac_touchdown"
+    ],
+    "subtitle": "myhd2audio.subtitle.evac_touchdown"
+  },
+  "sfx.stim_inject": {
+    "sounds": [
+      "myhd2audio:sfx/stim_inject"
+    ],
+    "subtitle": "myhd2audio.subtitle.stim_inject"
+  },
+  "sfx.bug_alert": {
+    "sounds": [
+      "myhd2audio:sfx/bug_alert"
+    ],
+    "subtitle": "myhd2audio.subtitle.bug_alert"
+  },
+  "sfx.bug_breach": {
+    "sounds": [
+      "myhd2audio:sfx/bug_breach"
+    ],
+    "subtitle": "myhd2audio.subtitle.bug_breach"
+  },
+  "sfx.blast_grenade": {
+    "sounds": [
+      "myhd2audio:sfx/blast_grenade"
+    ]
+  },
+  "sfx.blast_plasma": {
+    "sounds": [
+      "myhd2audio:sfx/blast_plasma"
+    ]
+  },
+  "sfx.blast_at": {
+    "sounds": [
+      "myhd2audio:sfx/blast_at"
+    ]
+  },
+  "sfx.blast_airburst": {
+    "sounds": [
+      "myhd2audio:sfx/blast_airburst"
+    ]
+  },
+  "sfx.blast_nuke": {
+    "sounds": [
+      "myhd2audio:sfx/blast_nuke"
+    ]
+  },
+  "sfx.blast_orbital": {
+    "sounds": [
+      "myhd2audio:sfx/blast_orbital"
+    ]
+  },
+  "sfx.blast_napalm": {
+    "sounds": [
+      "myhd2audio:sfx/blast_napalm"
+    ]
+  },
+  "music.takeoff": {
+    "sounds": [
+      {
+        "name": "myhd2audio:music/takeoff",
+        "stream": true
+      }
+    ]
+  }
+}

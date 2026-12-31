@@ -1,0 +1,16 @@
+{
+  "stratagem.orbital_impact": {
+    "subtitle": "hd2weapons.subtitle.orbital_impact",
+    "sounds": [
+      "hd2weapons:stratagem/orbital_impact_1",
+      "hd2weapons:stratagem/orbital_impact_2",
+      "hd2weapons:stratagem/orbital_impact_3"
+    ]
+  },
+  "stratagem.orbital_incoming": {
+    "subtitle": "hd2weapons.subtitle.orbital_incoming",
+    "sounds": [
+      "hd2weapons:stratagem/orbital_incoming"
+    ]
+  }
+}

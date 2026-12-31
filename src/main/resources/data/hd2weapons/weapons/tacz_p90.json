@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:p90",
+  "displayName": "P90 冲锋枪",
+  "weaponSlot": "PRIMARY",
+  "standardDamage": 46,
+  "durableDamage": 9,
+  "penetration": 3,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 大弹匣中甲压制"
+}

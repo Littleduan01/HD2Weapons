@@ -1,0 +1,11 @@
+{
+  "_comment": "parent=item/handheld 给的是第三人称/掉落的合理变换。第一人称被显式覆盖成 identity：球的中心在模型空间是 (0.5,0.5,0.5)，平移 -8/16 = -0.5 之后正好落在手部坐标系的原点上，位置完全由 StratagemBallClientExtensions.applyForgeHandTransform 决定 —— 只有一处可调，不会两边互相抵消。",
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "hd2weapons:item/stratagem_ball"
+  },
+  "display": {
+    "firstperson_righthand": { "rotation": [0, 0, 0], "translation": [-8, -8, -8], "scale": [1, 1, 1] },
+    "firstperson_lefthand":  { "rotation": [0, 0, 0], "translation": [-8, -8, -8], "scale": [1, 1, 1] }
+  }
+}

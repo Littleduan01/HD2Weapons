@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:scar_l",
+  "displayName": "SCAR-L 突击步枪",
+  "weaponSlot": "PRIMARY",
+  "standardDamage": 84,
+  "durableDamage": 21,
+  "penetration": 2,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 通用轻甲输出"
+}

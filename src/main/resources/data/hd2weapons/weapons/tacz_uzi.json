@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:uzi",
+  "displayName": "乌兹冲锋枪",
+  "weaponSlot": "PRIMARY",
+  "standardDamage": 86,
+  "durableDamage": 12,
+  "penetration": 2,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 轻甲短时爆发"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "hd2weapons:resupply",
+  "displayName": "小队补给",
+  "category": "SQUAD",
+  "inputSequence": ["DOWN", "DOWN", "UP", "RIGHT"],
+  "callInTimeTicks": 40,
+  "cooldownTicks": 0,
+  "maxCharges": -1,
+  "rechargeMode": "COOLDOWN",
+  "targetingMode": "THROWN_BEACON",
+  "payloadId": "hd2weapons:resupply",
+  "enabled": true,
+  "defaultEquipped": true,
+  "hd2Source": "MyHD2 -D POC",
+  "pocFields": ["callInTimeTicks", "cooldownTicks"],
+  "pocReason": "Team cooldown belongs to the current mission attempt in HD2Mission, never to the thrower."
+}

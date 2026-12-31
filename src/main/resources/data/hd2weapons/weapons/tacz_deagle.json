@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:deagle",
+  "displayName": ".50 沙漠之鹰",
+  "weaponSlot": "SECONDARY",
+  "standardDamage": 145,
+  "durableDamage": 40,
+  "penetration": 3,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 重击中甲"
+}

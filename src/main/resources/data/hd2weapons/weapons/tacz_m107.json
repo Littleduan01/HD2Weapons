@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:m107",
+  "displayName": "M107 .50口径反器材步枪",
+  "weaponSlot": "SUPPORT",
+  "standardDamage": 325,
+  "durableDamage": 155,
+  "penetration": 4,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 连续反重甲"
+}

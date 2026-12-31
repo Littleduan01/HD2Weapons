@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:spr15hb",
+  "displayName": "SPR-15 HB “射手座” 反狙击步枪",
+  "weaponSlot": "PRIMARY",
+  "standardDamage": 87,
+  "durableDamage": 32,
+  "penetration": 3,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 小弹匣中甲爆发"
+}

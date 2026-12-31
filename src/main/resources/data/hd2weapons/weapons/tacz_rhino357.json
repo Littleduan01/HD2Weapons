@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:rhino357",
+  "displayName": ".357 犀牛 左轮手枪",
+  "weaponSlot": "SECONDARY",
+  "standardDamage": 175,
+  "durableDamage": 58,
+  "penetration": 3,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 中甲重击"
+}

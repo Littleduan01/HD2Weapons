@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:m9a4",
+  "displayName": "伯莱塔 M9A4 手枪",
+  "weaponSlot": "SECONDARY",
+  "standardDamage": 64,
+  "durableDamage": 17,
+  "penetration": 2,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 耐久补伤"
+}

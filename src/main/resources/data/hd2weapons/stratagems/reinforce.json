@@ -1,0 +1,30 @@
+{
+  "_comment": " Reinforce. This is a mission-scoped thrown UTILITY: the beacon is server-authoritative, produces no OrbitalShell/BlastEntity, and HD2Mission consumes StratagemUtilityResolveEvent.",
+  "id": "hd2weapons:reinforce",
+  "displayName": "增援",
+  "category": "SQUAD",
+  "_categoryNote": "Team utility with a dedicated reinforcement pool. Visibility is published by HD2Mission; server authorization is re-checked again on utility resolve.",
+  "inputSequence": [
+    "UP",
+    "DOWN",
+    "RIGHT",
+    "LEFT",
+    "UP"
+  ],
+  "_inputSequence_note": "HD2 Reinforce: UDRLU. See docs/research/hd2-stratagem-codes/stratagem-codes.json.",
+  "callInTimeTicks": 80,
+  "_callInTimeTicks_note": "POC: 4 seconds. Gameplay timing requires runtime tuning; not claimed as HD2 source data.",
+  "cooldownTicks": 0,
+  "maxCharges": -1,
+  "rechargeMode": "COOLDOWN",
+  "targetingMode": "THROWN_BEACON",
+  "payloadId": "hd2weapons:reinforce",
+  "enabled": true,
+  "defaultEquipped": true,
+  "hd2Source": "https://helldivers.wiki.gg/wiki/Reinforce (input sequence only)",
+  "pocFields": [
+    "callInTimeTicks",
+    "category"
+  ],
+  "pocReason": "The authoritative resource limit is HD2Mission.reinforcementPool, not HD2Weapons charges. These fields are placeholders for static integration testing."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "hd2weapons:support_ac7",
+  "displayName": "AC-8 机炮",
+  "category": "SUPPORT",
+  "inputSequence": [
+    "DOWN",
+    "LEFT",
+    "DOWN",
+    "UP",
+    "UP",
+    "RIGHT"
+  ],
+  "callInTimeTicks": 155,
+  "cooldownTicks": 9600,
+  "maxCharges": -1,
+  "rechargeMode": "COOLDOWN",
+  "targetingMode": "THROWN_BEACON",
+  "payloadId": "hd2weapons:support_ac7",
+  "enabled": true,
+  "defaultEquipped": false,
+  "hd2Source": "helldivers.wiki.gg API verified 2026-12-19 (AC-8 机炮: call_time=7.75s, cooldown=480s)"
+}

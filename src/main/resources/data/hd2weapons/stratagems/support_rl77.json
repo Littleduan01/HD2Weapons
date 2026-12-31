@@ -1,0 +1,21 @@
+{
+  "id": "hd2weapons:support_rl77",
+  "displayName": "RL-77 空爆火箭弹",
+  "category": "SUPPORT",
+  "inputSequence": [
+    "DOWN",
+    "UP",
+    "UP",
+    "LEFT",
+    "RIGHT"
+  ],
+  "callInTimeTicks": 155,
+  "cooldownTicks": 9600,
+  "maxCharges": -1,
+  "rechargeMode": "COOLDOWN",
+  "targetingMode": "THROWN_BEACON",
+  "payloadId": "hd2weapons:support_rl77",
+  "enabled": true,
+  "defaultEquipped": false,
+  "hd2Source": "helldivers.wiki.gg API verified 2026-12-19 (RL-77 空爆火箭弹: call_time=7.75s, cooldown=480s)"
+}

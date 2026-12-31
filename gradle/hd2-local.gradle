@@ -1,0 +1,31 @@
+// Standalone MyHD2 local.properties / -P / env property loader.
+// Supports:
+//   1. Gradle -P<key>=<value> command-line properties (highest priority)
+//   2. local.properties in this repo or up to 5 parent directories (UTF-8)
+//   3. Environment variables (HD2_<UPPER_KEY>)
+def hd2LocalProps = new Properties()
+def hd2Cursor = rootDir
+def hd2LocalFile = null
+for (int hd2i = 0; hd2i < 5 && hd2Cursor != null && hd2LocalFile == null; hd2i++) {
+    def hd2Candidate = new File(hd2Cursor, 'local.properties')
+    if (hd2Candidate.isFile()) { hd2LocalFile = hd2Candidate }
+    hd2Cursor = hd2Cursor.parentFile
+}
+if (hd2LocalFile != null) {
+    hd2LocalFile.withReader('UTF-8') { hd2LocalProps.load(it) }
+}
+[
+    'root', 'tacz_jar_path', 'geckolib_jar_path', 'lab_engine_src',
+    'hd2weapons_jar_dir', 'hd2enemies_jar_dir', 'hd2core_jar_dir',
+    'hd2objectives_jar_dir', 'network_root'
+].each { hd2Key ->
+    if (!project.hasProperty(hd2Key)) {
+        def hd2Value = hd2LocalProps.getProperty(hd2Key)
+        if (!hd2Value) {
+            hd2Value = System.getenv('HD2_' + hd2Key.toUpperCase())
+        }
+        if (hd2Value) {
+            project.ext.set(hd2Key, hd2Value)
+        }
+    }
+}

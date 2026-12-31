@@ -1,0 +1,108 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.143'
+}
+
+// ---------------------------------------------------------------------------------------------
+// Machine-specific absolute paths.
+//
+// These used to live in gradle.properties, which meant every machine that checked out the repository and
+// had a different drive letter had to rewrite tracked files - two commits exist purely for that, and they
+// fight each other on every pull. They now live in <repo>/local.properties, which is gitignored: one file
+// per machine, no tracked diff.
+//
+// Loaded here, right after the plugins block (Gradle allows nothing before it except buildscript and
+// pluginManagement), and written into ext because Project.property() consults ext before the
+// gradle.properties defaults - so the existing `project.tacz_jar_path` references below are unchanged.
+// ---------------------------------------------------------------------------------------------
+// Shared local.properties loader: keeps project.ext keys identical.
+apply from: new File(rootDir, 'gradle/hd2-local.gradle')
+// ---------------------------------------------------------------------------------------------
+
+
+// ============================================================
+// HD2Weapons build script
+// Minecraft : 1.21.1
+// NeoForge  : 21.1.249
+// TaCZ      : 1.1.8-hotfix-r6 (compile only, never bundled)
+// Java      : 21
+// Encoding  : UTF-8
+// ============================================================
+
+group = project.mod_group_id
+version = project.mod_version
+base.archivesName = project.mod_id
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+    withSourcesJar()
+}
+
+neoForge {
+    version = project.neoforge_version
+    validateAccessTransformers = true
+
+    runs {
+        client {
+            client()
+            gameDirectory = project.file('run/client')
+        }
+        server {
+            server()
+            gameDirectory = project.file('run/server')
+        }
+    }
+}
+
+repositories {
+    mavenLocal()
+    mavenCentral()
+}
+
+dependencies {
+    // TaCZ is provided by the runtime (server + client mods folder).
+    // We only compile against it; HD2Weapons must never shade or redistribute it.
+    compileOnly files(project.tacz_jar_path)
+    // HD2Core provides the unified client VFX post-processing pipeline (SelectiveBloom + ScreenDistortion).
+    compileOnly fileTree(dir: project.hd2core_jar_dir, include: 'hd2core-*.jar', exclude: '*-sources.jar')
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.compilerArgs << '-Xlint:all,-serial,-processing'
+}
+
+tasks.withType(Javadoc).configureEach {
+    options.encoding = 'UTF-8'
+    options.addStringOption('Xdoclint:none', '-quiet')
+}
+
+jar {
+    archiveBaseName = 'hd2weapons'
+    archiveVersion = project.version
+}
+
+// neoforge.mods.toml uses ${...} placeholders - they must be expanded at build time,
+// otherwise NeoForge rejects the jar with "not a valid mod file".
+tasks.named('processResources', ProcessResources).configure {
+    var expandProps = [
+            'minecraft_version'      : project.minecraft_version,
+            'minecraft_version_range': project.minecraft_version_range,
+            'neoforge_version'       : project.neoforge_version,
+            'neoforge_version_range' : project.neoforge_version_range,
+            'mod_id'                 : project.mod_id,
+            'mod_name'               : project.mod_name,
+            'mod_version'            : project.mod_version,
+            'mod_authors'            : project.mod_authors,
+            'mod_description'        : project.mod_description,
+            'mod_license'            : project.mod_license
+    ]
+    filesMatching(['META-INF/neoforge.mods.toml']) {
+        expand expandProps
+    }
+}
+
+// Reminder: HD2Weapons is server safe. Load-bearing client classes (if any) must live
+// behind Dist.CLIENT isolation; the current code touches no renderer at all.

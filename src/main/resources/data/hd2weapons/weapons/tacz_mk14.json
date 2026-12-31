@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:mk14",
+  "displayName": "MK14 EBR 精确射手步枪",
+  "weaponSlot": "PRIMARY",
+  "standardDamage": 192,
+  "durableDamage": 72,
+  "penetration": 3,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 精确重击"
+}

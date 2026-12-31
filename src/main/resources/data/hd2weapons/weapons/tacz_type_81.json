@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:type_81",
+  "displayName": "81-1式 制式步枪",
+  "weaponSlot": "PRIMARY",
+  "standardDamage": 93,
+  "durableDamage": 34,
+  "penetration": 2,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 轻甲耐久特化"
+}

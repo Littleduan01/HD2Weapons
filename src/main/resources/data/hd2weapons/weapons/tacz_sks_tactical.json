@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:sks_tactical",
+  "displayName": "SKS 战术步枪",
+  "weaponSlot": "PRIMARY",
+  "standardDamage": 130,
+  "durableDamage": 26,
+  "penetration": 3,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 快速中甲点射"
+}

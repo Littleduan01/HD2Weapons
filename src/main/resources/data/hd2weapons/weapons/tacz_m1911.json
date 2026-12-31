@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:m1911",
+  "displayName": "M1911 手枪",
+  "weaponSlot": "SECONDARY",
+  "standardDamage": 103,
+  "durableDamage": 23,
+  "penetration": 2,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 小弹匣重击"
+}

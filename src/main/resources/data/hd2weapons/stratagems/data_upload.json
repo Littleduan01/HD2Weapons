@@ -1,0 +1,30 @@
+{
+  "_comment": "上传数据 —— 本项目的**第一个 targetingMode=SELF 战备**，也是 SELF 模式的第一个使用者。呼叫参数在这里，载荷参数在 stratagem_payloads/data_upload.json（kind=UTILITY，刻意无伤害）。⚠️ 它不发战备球：序列输入完就结算，效果由 HD2Objectives 订阅 StratagemSelfCallEvent 认领（站在目标终端旁 = 开始上传）。",
+  "id": "hd2weapons:data_upload",
+  "displayName": "上传数据",
+  "category": "OBJECTIVE",
+  "_categoryNote": "HD2 的 stratagem_type = Objective（Mission Stratagem，不在常规战备清单里，只在目标旁可用）。见 helldivers.wiki.gg/wiki/Upload_Data 的 infobox（2026-10-03 读原始 wikitext 核对）。本项目里 Category 只影响命令分组，不参与任何逻辑分支。",
+  "inputSequence": [
+    "LEFT",
+    "RIGHT",
+    "UP",
+    "UP",
+    "UP"
+  ],
+  "_inputSequence_note": "呼叫码 = 左→右↑↑↑（LRUUU，5 步）。来源：helldivers.wiki.gg/wiki/Upload_Data 的 infobox `stratagem_code = {{Stratagem_code|left|right|up|up|up}}`，以及 helldivers.wiki.gg/wiki/Upload_Escape_Pod_Data 的 Objective Steps「It has the following code: {{Stratagem code|left|right|up|up|up}}」—— 两处独立字段一致（2026-10-03 读原始 wikitext 核对）。箭头顺序不是猜的：同一个模板在 Orbital_380mm_HE_Barrage 上写出 `right|down|up|up|left|down|down`，与本项目已经随包的 380mm 码逐位一致，可见模板是按**真实输入顺序**列箭头的。\n不碰撞：启用中的另外三条码是 RRU / RRDLRU / RDUULDD，全部以 RIGHT 起手，而这条以 LEFT 起手 —— 既不相等也不互为前缀（StratagemValidator 的两条规则都查；离线镜像 tools/verify_stratagem_data.py 逐个文件查）。",
+  "callInTimeTicks": 0,
+  "_callInTimeTicks_note": "0 是**语义正确**而不是省略：SELF 没有信标、没有弹道，也就没有 call-in 时间（见 TargetingMode.SELF 的 javadoc）。⚠️ HD2 的 Stratagem Stats Table 给的是 `call_time = 4`（4 秒）—— 那 4 秒是「输入完码到上传开始」的前摇，**本项目目前没有实现它**（终端的 CONNECTING 步是零停留步，见 TerminalComponent）。这是已知 GAP，不是把它当成 0。",
+  "cooldownTicks": 0,
+  "maxCharges": -1,
+  "rechargeMode": "COOLDOWN",
+  "targetingMode": "SELF",
+  "payloadId": "hd2weapons:data_upload",
+  "enabled": true,
+  "defaultEquipped": true,
+  "hd2Source": "helldivers.wiki.gg/wiki/Upload_Data（2026-10-03 读原始 wikitext）：`stratagem_code = {{Stratagem_code|left|right|up|up|up}}`、`stratagem_type = Objective`、Stratagem Stats Table `call_time = 4 / uses = 1 / cooldown = 0`，正文「It's only available while near the Escape Pod」。同一 wiki 的 Upload_Escape_Pod_Data 页给了目标侧的数字：「The stratagem becomes available when within 30 meters of the crash site」「The upload will take 40 seconds. If the uploader dies or leaves the 30 meter radius, the upload progress will drain」。\n**两个数字落在了别处**：30 m 与 40 s 是**目标**的参数，写进 HD2Objectives 的 data/hd2objectives/objectives/terminal_upload.json（activationRadius=30、uploadSeconds=40），不在本文件里 —— 战备定义只管「怎么呼叫」。",
+  "pocFields": [
+    "maxCharges"
+  ],
+  "pocReason": "**唯一仍标 POC 的是 `uses`。** HD2 写 `uses = 1`，而本项目的 CHARGES 模式是「N 次 + 每 cooldownTicks 回充一格」—— 配上 HD2 的 `cooldown = 0` 会变成「1 tick 后回满」，是**假限制**；反过来 cooldownTicks=0 时 chargesOf 永不回充，又会让它用一次就永久失效。所以取 maxCharges=-1（无限）。真正的闸门不在次数上：它是**目标自己的状态**（终端是否可交互、是否已经完成）。\n⚠️ HD2 还有一条本文件不表达的行为：「Beginning the upload process will reset the enemy reinforcement cooldown」—— 那属于敌人刷新系统，**不在本次范围**（GAP）。",
+  "_selfNote": "⚠️ 这个战备**不消耗并发名额**、**不进主手**、**不进活动呼叫表**（SELF 是瞬时的）。代价记在生效那一刻；本文件的 cooldownTicks=0 = 无冷却（照抄 HD2）。防刷靠的是：① 输入 5 个方向键本身；② HD2Objectives 那侧的消息节流（同一玩家 N tick 内只提示一次）；③ ENGAGE 是幂等的（重复输入只是刷新同一次会话）。详见 StratagemService.resolveSelf。"
+}

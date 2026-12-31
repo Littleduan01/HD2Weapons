@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:m870",
+  "displayName": "M870 霰弹枪",
+  "weaponSlot": "PRIMARY",
+  "standardDamage": 55,
+  "durableDamage": 14,
+  "penetration": 2,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 近距重击 · 每枚弹丸，默认 9 枚"
+}

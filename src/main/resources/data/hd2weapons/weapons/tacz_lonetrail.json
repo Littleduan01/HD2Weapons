@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:lonetrail",
+  "displayName": ".30-06 孤星 手炮",
+  "weaponSlot": "SECONDARY",
+  "standardDamage": 310,
+  "durableDamage": 135,
+  "penetration": 4,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 单发破甲应急"
+}

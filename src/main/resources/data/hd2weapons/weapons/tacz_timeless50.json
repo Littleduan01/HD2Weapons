@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:timeless50",
+  "displayName": "§6永恒 .50 Z型",
+  "weaponSlot": "SECONDARY",
+  "standardDamage": 135,
+  "durableDamage": 52,
+  "penetration": 3,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 耐久部位补伤"
+}

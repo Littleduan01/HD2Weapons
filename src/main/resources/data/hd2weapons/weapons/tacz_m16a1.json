@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:m16a1",
+  "displayName": "M16A1 制式步枪",
+  "weaponSlot": "PRIMARY",
+  "standardDamage": 89,
+  "durableDamage": 14,
+  "penetration": 2,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 短弹匣高爆发"
+}

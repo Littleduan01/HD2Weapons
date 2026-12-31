@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:m95",
+  "displayName": "M95 .50口径反器材步枪",
+  "weaponSlot": "SUPPORT",
+  "standardDamage": 560,
+  "durableDamage": 320,
+  "penetration": 4,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 高耐久重甲特化"
+}

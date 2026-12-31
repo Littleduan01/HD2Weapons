@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:fn_evolys",
+  "displayName": "FN EVOLYS 机枪",
+  "weaponSlot": "SUPPORT",
+  "standardDamage": 89,
+  "durableDamage": 38,
+  "penetration": 3,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 持续削弱耐久部位"
+}

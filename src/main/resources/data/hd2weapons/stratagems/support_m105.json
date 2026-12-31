@@ -1,0 +1,22 @@
+{
+  "id": "hd2weapons:support_m105",
+  "displayName": "M-105 盟友",
+  "category": "SUPPORT",
+  "inputSequence": [
+    "DOWN",
+    "LEFT",
+    "DOWN",
+    "UP",
+    "UP",
+    "LEFT"
+  ],
+  "callInTimeTicks": 155,
+  "cooldownTicks": 9600,
+  "maxCharges": -1,
+  "rechargeMode": "COOLDOWN",
+  "targetingMode": "THROWN_BEACON",
+  "payloadId": "hd2weapons:support_m105",
+  "enabled": true,
+  "defaultEquipped": false,
+  "hd2Source": "helldivers.wiki.gg API verified 2026-12-19 (M-105 盟友: call_time=7.75s, cooldown=480s)"
+}

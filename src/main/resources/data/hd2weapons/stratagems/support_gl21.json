@@ -1,0 +1,21 @@
+{
+  "id": "hd2weapons:support_gl21",
+  "displayName": "GL-21 榴弹发射器",
+  "category": "SUPPORT",
+  "inputSequence": [
+    "DOWN",
+    "LEFT",
+    "UP",
+    "LEFT",
+    "DOWN"
+  ],
+  "callInTimeTicks": 155,
+  "cooldownTicks": 9600,
+  "maxCharges": -1,
+  "rechargeMode": "COOLDOWN",
+  "targetingMode": "THROWN_BEACON",
+  "payloadId": "hd2weapons:support_gl21",
+  "enabled": true,
+  "defaultEquipped": false,
+  "hd2Source": "helldivers.wiki.gg API verified 2026-12-19 (GL-21 榴弹发射器: call_time=7.75s, cooldown=480s)"
+}

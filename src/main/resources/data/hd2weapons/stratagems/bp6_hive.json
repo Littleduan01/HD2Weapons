@@ -1,0 +1,15 @@
+{
+  "id": "hd2weapons:bp6_hive",
+  "displayName": "BP-6「蜂巢」补给背包",
+  "category": "SUPPORT",
+  "inputSequence": ["DOWN", "LEFT", "UP", "RIGHT", "DOWN", "RIGHT"],
+  "callInTimeTicks": 155,
+  "cooldownTicks": 4800,
+  "maxCharges": -1,
+  "rechargeMode": "COOLDOWN",
+  "targetingMode": "THROWN_BEACON",
+  "payloadId": "hd2weapons:bp6_hive",
+  "enabled": true,
+  "defaultEquipped": false,
+  "hd2Source": "MyHD2 original BP-6 Hive: six boxes, 240s cooldown; equipment pod delivery."
+}

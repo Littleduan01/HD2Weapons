@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:m249",
+  "displayName": "M249 机枪",
+  "weaponSlot": "SUPPORT",
+  "standardDamage": 103,
+  "durableDamage": 25,
+  "penetration": 3,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 持续清群"
+}

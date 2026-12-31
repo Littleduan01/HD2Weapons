@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:hk_g3",
+  "displayName": "G3 战斗步枪",
+  "weaponSlot": "PRIMARY",
+  "standardDamage": 139,
+  "durableDamage": 62,
+  "penetration": 3,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 耐久部位点射"
+}

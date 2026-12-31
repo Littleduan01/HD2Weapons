@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:db_long",
+  "displayName": "DB-4 乌萨斯",
+  "weaponSlot": "PRIMARY",
+  "standardDamage": 61,
+  "durableDamage": 17,
+  "penetration": 2,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 双发爆发 · 每枚弹丸，默认 10 枚"
+}

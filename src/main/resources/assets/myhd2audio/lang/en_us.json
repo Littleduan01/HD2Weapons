@@ -1,0 +1,18 @@
+{
+  "myhd2audio.subtitle.shell_pass": "Shell pass",
+  "myhd2audio.subtitle.distant_boom": "Distant boom",
+  "myhd2audio.subtitle.evac_ack": "Evac ack",
+  "myhd2audio.subtitle.evac_approach": "Evac approach",
+  "myhd2audio.subtitle.ramp_open": "Ramp open",
+  "myhd2audio.subtitle.board_tick": "Board tick",
+  "myhd2audio.subtitle.evac_depart": "Evac depart",
+  "myhd2audio.subtitle.stim_ready": "Stim ready",
+  "myhd2audio.subtitle.supply_taken": "Supply taken",
+  "myhd2audio.subtitle.supply_land": "Supply land",
+  "myhd2audio.subtitle.dive_land": "Dive land",
+  "myhd2audio.subtitle.objective_done": "Objective done",
+  "myhd2audio.subtitle.rock_echo": "Rock echo",
+  "myhd2audio.subtitle.valley_echo": "Valley echo",
+  "myhd2audio.subtitle.evac_abort": "Evac abort",
+  "myhd2audio.subtitle.evac_touchdown": "Evac touchdown"
+}

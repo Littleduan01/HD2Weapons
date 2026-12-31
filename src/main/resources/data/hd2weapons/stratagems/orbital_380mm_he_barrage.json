@@ -1,0 +1,31 @@
+{
+  "_comment": " 扩展：轨道380mm高爆弹幕（火力网）。呼叫参数在这里，伤害参数在 stratagem_payloads/。",
+  "id": "hd2weapons:orbital_380mm_he_barrage",
+  "displayName": "轨道380mm高爆弹幕",
+  "category": "ORBITAL",
+  "inputSequence": [
+    "RIGHT",
+    "DOWN",
+    "UP",
+    "UP",
+    "LEFT",
+    "DOWN",
+    "DOWN"
+  ],
+  "_inputSequence_note": "呼叫码 = 右↓↑↑←↓↓（RDUULDD）。来源：helldivers.fandom.com/wiki/Stratagem_Codes 表格；同站 Orbital_380MM_HE_Barrage 页写 code=dswwass（WASD 记法）= D S W W A S S = 右↓↑↑←↓↓，两处独立字段一致（2026-09-26 核对）。",
+  "callInTimeTicks": 169,
+  "cooldownTicks": 4800,
+  "maxCharges": -1,
+  "rechargeMode": "COOLDOWN",
+  "targetingMode": "THROWN_BEACON",
+  "payloadId": "hd2weapons:orbital_380mm_he_barrage",
+  "enabled": true,
+  "defaultEquipped": true,
+  "hd2Source": "call-in 8.45s = 169 ticks（wiki.gg；fandom 写 8.5s，取更精确的）；cooldown 240s = 4800 ticks（两站一致）；uses unlimited；5 波 × 3 发 = 15 发。来源 helldivers.wiki.gg + helldivers.fandom.com（2026-09-26 核对）。",
+  "pocFields": [
+    "callInTimeTicks 的语义",
+    "barrageSpread",
+    "barrageIntervalTicks"
+  ],
+  "pocReason": "① callInTimeTicks=170 这里当**第一发**落地的时间用（HD2 的 call-in time 是'到打击开始'），弹幕本身还会再持续约 6 秒，所以总时长约 15 秒。wiki 没明说 8.5s 是第一发还是整个弹幕，标 INFERENCE。② 散布半径 20 格与间隔 9 tick 是设计取值（wiki 只给了发数 15，没给散布）。要改直接编辑本文件，然后 /hd2stratagem reload。"
+}

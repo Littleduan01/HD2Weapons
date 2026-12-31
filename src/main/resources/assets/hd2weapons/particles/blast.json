@@ -1,0 +1,13 @@
+{
+  "textures": [
+    "hd2weapons:hd2_fire",
+    "hd2weapons:hd2_shockwave",
+    "hd2weapons:hd2_star",
+    "hd2weapons:hd2_hit",
+    "hd2weapons:hd2_flash",
+    "hd2weapons:hd2_smoke",
+    "hd2weapons:hd2_fog",
+    "hd2weapons:hd2_electric",
+    "hd2weapons:hd2_ember"
+  ]
+}

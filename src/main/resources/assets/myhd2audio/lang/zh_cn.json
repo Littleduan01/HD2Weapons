@@ -1,0 +1,18 @@
+{
+  "myhd2audio.subtitle.shell_pass": "炮弹掠过",
+  "myhd2audio.subtitle.distant_boom": "远处轰响",
+  "myhd2audio.subtitle.evac_ack": "撤离请求已确认",
+  "myhd2audio.subtitle.evac_approach": "撤离飞船接近",
+  "myhd2audio.subtitle.ramp_open": "舱门开启与坡道就位",
+  "myhd2audio.subtitle.board_tick": "登机倒计时单次提示",
+  "myhd2audio.subtitle.evac_depart": "撤离飞船升空离场",
+  "myhd2audio.subtitle.stim_ready": "治疗生效反馈",
+  "myhd2audio.subtitle.supply_taken": "取走一盒补给",
+  "myhd2audio.subtitle.supply_land": "补给舱着地并解锁",
+  "myhd2audio.subtitle.dive_land": "飞扑落地与布料摩擦",
+  "myhd2audio.subtitle.objective_done": "任务节点完成",
+  "myhd2audio.subtitle.rock_echo": "岩面轰响",
+  "myhd2audio.subtitle.valley_echo": "山谷回响",
+  "myhd2audio.subtitle.evac_abort": "撤离中止",
+  "myhd2audio.subtitle.evac_touchdown": "撤离机触地"
+}

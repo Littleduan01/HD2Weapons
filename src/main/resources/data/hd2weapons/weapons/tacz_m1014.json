@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:m1014",
+  "displayName": "M1014 战斗霰弹枪",
+  "weaponSlot": "PRIMARY",
+  "standardDamage": 49,
+  "durableDamage": 10,
+  "penetration": 2,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 半自动清杂 · 每枚弹丸，默认 8 枚"
+}

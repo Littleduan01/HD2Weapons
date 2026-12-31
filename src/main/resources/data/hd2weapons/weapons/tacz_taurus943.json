@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:taurus943",
+  "displayName": ".22 943型 左轮手枪",
+  "weaponSlot": "SECONDARY",
+  "standardDamage": 126,
+  "durableDamage": 19,
+  "penetration": 2,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 轻甲弱点补伤"
+}

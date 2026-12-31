@@ -1,0 +1,22 @@
+{
+  "id": "hd2weapons:support_mgx42",
+  "displayName": "MGX-42 子弹风暴",
+  "category": "SUPPORT",
+  "inputSequence": [
+    "DOWN",
+    "LEFT",
+    "DOWN",
+    "RIGHT",
+    "UP",
+    "LEFT"
+  ],
+  "callInTimeTicks": 135,
+  "cooldownTicks": 1400,
+  "maxCharges": -1,
+  "rechargeMode": "COOLDOWN",
+  "targetingMode": "THROWN_BEACON",
+  "payloadId": "hd2weapons:support_mgx42",
+  "enabled": true,
+  "defaultEquipped": false,
+  "hd2Source": "helldivers.wiki.gg API verified 2026-12-19 (MGX-42 子弹风暴: call_time=6.75s, cooldown=70s)"
+}

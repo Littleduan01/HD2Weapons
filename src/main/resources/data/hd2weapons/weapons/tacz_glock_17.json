@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:glock_17",
+  "displayName": "格洛克 17 手枪",
+  "weaponSlot": "SECONDARY",
+  "standardDamage": 70,
+  "durableDamage": 11,
+  "penetration": 2,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 连续补伤"
+}

@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:springfield1873",
+  "displayName": "春田 1873 活门步枪",
+  "weaponSlot": "PRIMARY",
+  "standardDamage": 465,
+  "durableDamage": 190,
+  "penetration": 3,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 单发高额耐久伤害"
+}

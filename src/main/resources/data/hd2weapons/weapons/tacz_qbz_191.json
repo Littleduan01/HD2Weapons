@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:qbz_191",
+  "displayName": "191式 突击步枪",
+  "weaponSlot": "PRIMARY",
+  "standardDamage": 70,
+  "durableDamage": 15,
+  "penetration": 3,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 轻型中甲穿透"
+}

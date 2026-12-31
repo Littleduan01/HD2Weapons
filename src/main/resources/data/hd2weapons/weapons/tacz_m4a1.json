@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:m4a1",
+  "displayName": "M4A1 卡宾枪",
+  "weaponSlot": "PRIMARY",
+  "standardDamage": 75,
+  "durableDamage": 18,
+  "penetration": 2,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 通用清杂"
+}

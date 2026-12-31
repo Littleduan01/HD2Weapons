@@ -1,0 +1,22 @@
+{
+  "_comment": " 战备定义。呼叫参数（这里）与伤害参数（stratagem_payloads/）分开存放。字段含义见 StratagemDefinition 的 javadoc。config/hd2weapons/stratagems/ 下的同名文件会整份替换这一份。",
+  "id": "hd2weapons:orbital_precision_strike",
+  "displayName": "轨道精准打击",
+  "category": "ORBITAL",
+  "inputSequence": [
+    "RIGHT",
+    "RIGHT",
+    "UP"
+  ],
+  "callInTimeTicks": 89,
+  "cooldownTicks": 1600,
+  "maxCharges": -1,
+  "rechargeMode": "COOLDOWN",
+  "targetingMode": "THROWN_BEACON",
+  "payloadId": "hd2weapons:orbital_precision",
+  "_displayName_note": "HD2 官方中文名（helldivers.wiki.gg 的 stratagems_cn 本地化）。左侧战备面板直接显示这个字符串。",
+  "enabled": true,
+  "defaultEquipped": true,
+  "hd2Source": "call-in 4.45s = 89 ticks；cooldown 80s = 1600 ticks（changelog 记 90 → 80）；uses unlimited；4000 直击 + 1500 爆炸，弹体 AP8 / 爆炸 AP6。来源 helldivers.fandom.com/wiki/Orbital_Precision_Strike（2026-09-26 核对）。",
+  "_inputSequence_note": "呼叫码 = 右右上（RRU）。来源：helldivers.fandom.com/wiki/Stratagem_Codes 的表格（{{R}}{{R}}{{U}}）与 Orbital_Precision_Strike 页的 code=ddw（WASD 记法）两处独立字段一致；2026-09-26 核对。"
+}

@@ -1,0 +1,6 @@
+{
+  "_comment": "上传数据的载荷 —— kind=UTILITY：**刻意没有任何伤害**。它的效果整个由订阅 StratagemSelfCallEvent 的模块提供（HD2Objectives 的终端上传）。见 StratagemPayloadDefinition.Kind.UTILITY 与 StratagemValidator 里那条**反向**规则：UTILITY 载荷配了伤害/地形破坏/燃烧就是数据错误 —— 因为 SELF 在呼叫者脚下结算，那会炸到呼叫的人自己。",
+  "id": "hd2weapons:data_upload",
+  "kind": "UTILITY",
+  "_noDamageNote": "这里**不要**加 directDamage / explosionDamage / terrainRadius / igniteSeconds。校验器（以及它的离线镜像 tools/verify_stratagem_data.py）会把任何一项非零值判成错误。要让上传有表现，改的是 HD2Objectives 那边（终端的方块显示、HUD 进度条），不是给这个载荷塞一个假爆炸。"
+}

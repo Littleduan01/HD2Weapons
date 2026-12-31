@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:aa12",
+  "displayName": "AA12 霰弹枪",
+  "weaponSlot": "PRIMARY",
+  "standardDamage": 27,
+  "durableDamage": 5,
+  "penetration": 2,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 连发清群 · 每枚弹丸，默认 10 枚"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "hd2weapons:echo_recorder",
+  "displayName": "呼叫回声记录仪",
+  "category": "OBJECTIVE",
+  "inputSequence": [
+    "LEFT",
+    "DOWN",
+    "UP",
+    "RIGHT",
+    "DOWN"
+  ],
+  "callInTimeTicks": 40,
+  "cooldownTicks": 0,
+  "maxCharges": -1,
+  "rechargeMode": "COOLDOWN",
+  "targetingMode": "THROWN_BEACON",
+  "payloadId": "hd2weapons:echo_recorder",
+  "enabled": true,
+  "defaultEquipped": false,
+  "hd2Source": "MyHD2 -J original",
+  "pocFields": [
+    "callInTimeTicks",
+    "cooldownTicks"
+  ],
+  "pocReason": "Two-second echo pod dispatch, no personal or squad charge."
+}

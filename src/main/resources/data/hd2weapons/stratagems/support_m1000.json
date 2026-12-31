@@ -1,0 +1,22 @@
+{
+  "id": "hd2weapons:support_m1000",
+  "displayName": "M-1000 重装机枪",
+  "category": "SUPPORT",
+  "inputSequence": [
+    "DOWN",
+    "LEFT",
+    "RIGHT",
+    "DOWN",
+    "UP",
+    "UP"
+  ],
+  "callInTimeTicks": 155,
+  "cooldownTicks": 9600,
+  "maxCharges": -1,
+  "rechargeMode": "COOLDOWN",
+  "targetingMode": "THROWN_BEACON",
+  "payloadId": "hd2weapons:support_m1000",
+  "enabled": true,
+  "defaultEquipped": false,
+  "hd2Source": "helldivers.wiki.gg API verified 2026-12-19 (M-1000 重装机枪: call_time=7.75s, cooldown=480s)"
+}

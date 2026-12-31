@@ -1,0 +1,13 @@
+{
+  "gunId": "tacz:rpg7",
+  "displayName": "RPG-7 火箭筒",
+  "weaponSlot": "SUPPORT",
+  "standardDamage": 1450,
+  "durableDamage": 1200,
+  "penetration": 6,
+  "impactExplosionDamage": 280,
+  "impactExplosionRadius": 4,
+  "impactExplosionInnerRadius": 1.5,
+  "impactExplosionPenetration": 4,
+  "hd2Source": "MyHD2 POC · 重甲直击"
+}

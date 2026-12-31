@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:g36k",
+  "displayName": "G36K 突击步枪",
+  "weaponSlot": "PRIMARY",
+  "standardDamage": 78,
+  "durableDamage": 16,
+  "penetration": 2,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 高密度清杂"
+}

@@ -1,0 +1,17 @@
+{
+  "_comment": " 战备载荷定义（伤害参数）。与 stratagems/ 里的呼叫参数分开：一个载荷可以被多个呼叫码复用。两段伤害模型与既有武器一致（AC-8 = 直击 325 + 爆炸 150），两段都走 BlastEntity，因此穿甲/爆炸抗性/逐部位结算/击杀归因全部复用既有管线。",
+  "id": "hd2weapons:orbital_precision",
+  "kind": "ORBITAL_STRIKE",
+  "directDamage": 4000,
+  "directRadius": 1.0,
+  "directPenetration": 8,
+  "explosionDamage": 1500,
+  "explosionRadius": 12.0,
+  "explosionInnerRadius": 4.0,
+  "explosionPenetration": 6,
+  "delayTicks": 0,
+  "creditGunId": "hd2weapons:stratagem/orbital_precision_strike",
+  "hd2Source": "helldivers.wiki.gg/wiki/Orbital_Precision_Strike（2026-09-26 核对）：弹体 380mm HE CANNON ROUND_P 4000 ballistic、AP8（Anti-Tank IV）；爆炸 380mm HE CANNON ROUND_P_IE 1500、AP6（Anti-Tank II）；内半径 4m / 外半径 12m / 冲击波 18m；Bombardment Area Size 1m。AP 等级→数值的对照取自同站 Damage_Comparison 的图标编号（AP0 Unarmored / AP2 Light / AP3 Medium / AP4 Heavy / AP5 AT-I / AP6 AT-II / AP7 AT-III / AP8 AT-IV），与本项目既有武器数据用的是同一套映射（EAT-411 = Anti-Tank II = AP6）。",
+  "pocFields": ["directRadius"],
+  "pocReason": "directRadius 是 POC：wiki 给的是 'Bombardment Area Size 1 m'，没有说这是半径还是直径，也没有说是球形还是方形。这里按半径 1.0 格处理，标记 INFERENCE。delayTicks=0 是刻意的：HD2 的 call-in time(4.45s) 本身就是'信标落地到打击生效'，已计入 callInTimeTicks，再叠一次会是 8.9 秒。"
+}

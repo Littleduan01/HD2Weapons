@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:hk416d",
+  "displayName": "HK-416A5 突击步枪",
+  "weaponSlot": "PRIMARY",
+  "standardDamage": 65,
+  "durableDamage": 14,
+  "penetration": 2,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 快速清群"
+}

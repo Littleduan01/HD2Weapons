@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:kar98",
+  "displayName": "毛瑟 KAR98K 制式步枪",
+  "weaponSlot": "PRIMARY",
+  "standardDamage": 340,
+  "durableDamage": 88,
+  "penetration": 3,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 高额弱点伤害"
+}

@@ -1,0 +1,10 @@
+{
+  "ammoModeGuns": [
+    "zeta:ac7"
+  ],
+  "coreDefaultStratagems": [
+    "hd2weapons:reinforce",
+    "hd2weapons:resupply",
+    "hd2weapons:data_upload"
+  ]
+}

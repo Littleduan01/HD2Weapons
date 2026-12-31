@@ -1,0 +1,13 @@
+{
+  "gunId": "tacz:m320",
+  "displayName": "M320 榴弹发射器",
+  "weaponSlot": "SUPPORT",
+  "standardDamage": 65,
+  "durableDamage": 35,
+  "penetration": 2,
+  "impactExplosionDamage": 420,
+  "impactExplosionRadius": 7,
+  "impactExplosionInnerRadius": 3,
+  "impactExplosionPenetration": 3,
+  "hd2Source": "MyHD2 POC · 广域清群"
+}

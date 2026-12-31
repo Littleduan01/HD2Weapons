@@ -1,0 +1,21 @@
+{
+  "id": "hd2weapons:support_quasar",
+  "displayName": "LAS-99 类星体",
+  "category": "SUPPORT",
+  "inputSequence": [
+    "DOWN",
+    "DOWN",
+    "UP",
+    "LEFT",
+    "RIGHT"
+  ],
+  "callInTimeTicks": 155,
+  "cooldownTicks": 9600,
+  "maxCharges": -1,
+  "rechargeMode": "COOLDOWN",
+  "targetingMode": "THROWN_BEACON",
+  "payloadId": "hd2weapons:support_quasar",
+  "enabled": true,
+  "defaultEquipped": false,
+  "hd2Source": "helldivers.wiki.gg API verified 2026-12-19 (LAS-99 类星体: call_time=7.75s, cooldown=480s)"
+}

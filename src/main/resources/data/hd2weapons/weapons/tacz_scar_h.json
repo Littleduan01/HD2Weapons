@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:scar_h",
+  "displayName": "SCAR-H 战斗步枪",
+  "weaponSlot": "PRIMARY",
+  "standardDamage": 116,
+  "durableDamage": 39,
+  "penetration": 3,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 中甲持续输出"
+}

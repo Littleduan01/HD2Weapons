@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:ai_awp",
+  "displayName": "精密国际 AWM 狙击步枪",
+  "weaponSlot": "SUPPORT",
+  "standardDamage": 410,
+  "durableDamage": 165,
+  "penetration": 4,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 重型精确支援"
+}

@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:hk_mk23",
+  "displayName": "MK23 进攻手枪",
+  "weaponSlot": "SECONDARY",
+  "standardDamage": 215,
+  "durableDamage": 68,
+  "penetration": 3,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 慢速精确重击"
+}

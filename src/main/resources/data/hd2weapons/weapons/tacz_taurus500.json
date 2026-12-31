@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:taurus500",
+  "displayName": "金牛座 \"狂暴猎手\" 手炮",
+  "weaponSlot": "SECONDARY",
+  "standardDamage": 255,
+  "durableDamage": 110,
+  "penetration": 4,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 低频重甲补伤"
+}

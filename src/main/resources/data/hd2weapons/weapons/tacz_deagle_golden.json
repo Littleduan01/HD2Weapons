@@ -1,0 +1,11 @@
+{
+  "gunId": "tacz:deagle_golden",
+  "displayName": ".357 黄金沙漠之鹰",
+  "weaponSlot": "SECONDARY",
+  "standardDamage": 125,
+  "durableDamage": 31,
+  "penetration": 3,
+  "impactExplosionDamage": 0,
+  "impactExplosionRadius": 0,
+  "hd2Source": "MyHD2 POC · 快速中甲补伤"
+}

@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.myhd2.hd2weapons.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["GunDataAccessor", "ReloadFeedAccessor", "CommonGunIndexMixin", "GunMeleeMixin", "EntityKineticBulletDiveMixin"],
+  "client": ["LocalPlayerAimErgonomicsMixin", "CameraRecoilLimbMixin", "ErgonomicsAdsLagMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
